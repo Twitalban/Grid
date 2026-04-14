@@ -1,0 +1,154 @@
+.container {
+  position: relative;
+  z-index: 1;
+  width: 600px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.greeting {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.aiAvatar {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+}
+
+.aiAvatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.greetingText {
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 32px;
+  color: var(--slate-900);
+  white-space: nowrap;
+}
+
+.promptArea {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  width: 100%;
+}
+
+.promptBox {
+  background: var(--white);
+  border: 1px solid var(--slate-200);
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1), 0 10px 15px rgba(0,0,0,0.1);
+  cursor: text;
+}
+
+.promptTextRow {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 20px;
+  position: relative;
+}
+
+.placeholder {
+  flex: 1;
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--slate-400);
+  line-height: 20px;
+  pointer-events: none;
+  user-select: none;
+}
+
+.textarea {
+  position: absolute;
+  inset: 0;
+  border: none;
+  outline: none;
+  resize: none;
+  font-size: 14px;
+  font-weight: 400;
+  font-family: 'Inter', sans-serif;
+  color: var(--slate-900);
+  line-height: 20px;
+  background: transparent;
+  width: 100%;
+  overflow: hidden;
+}
+
+.promptActions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.sendBtn {
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  border: 1px solid rgba(255,255,255,0.2);
+  background: linear-gradient(to bottom, var(--indigo-600), var(--indigo-700));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.sendIcon {
+  width: 20px;
+  height: 20px;
+  transform: rotate(-90deg);
+}
+
+.suggestions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+}
+
+.suggestionBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--white);
+  border: 1px solid var(--slate-300);
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: 'Inter', sans-serif;
+  color: #1d293d;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.suggestionBtn:hover {
+  background: var(--slate-50);
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+}
+
+.moreSoon {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--slate-500);
+  line-height: 20px;
+  text-align: center;
+}

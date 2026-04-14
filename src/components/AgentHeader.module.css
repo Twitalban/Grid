@@ -1,0 +1,42 @@
+.agentHeader {
+  background: var(--white);
+  border-bottom: 1px solid var(--slate-300);
+  height: 56px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-shrink: 0;
+}
+
+.center {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.iconBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.iconBtn:hover {
+  background: var(--slate-50);
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+}
+
+.aiIcon {
+  width: 24px;
+  height: 24px;
+}
